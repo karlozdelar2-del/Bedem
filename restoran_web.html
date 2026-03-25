@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restoran Naziv</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f5f0;
+    color: #2b2b2b;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(0,0,0,0.6);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://via.placeholder.com/1600x900') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    background: #a67c52;
+    padding: 14px 28px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #8b5e3c;
+}
+
+section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.testimonials {
+    display: grid;
+    gap: 20px;
+}
+
+.testimonials .card {
+    background: #fffaf3;
+}
+
+.form input, .form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+}
+
+footer {
+    background: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="navbar">
+    <div>Restoran Naziv</div>
+    <div>
+        <a href="#">Početna</a>
+        <a href="#">Jelovnik</a>
+        <a href="#">Kontakt</a>
+    </div>
+</div>
+
+<section class="hero">
+    <div>
+        <h1>Restoran Naziv</h1>
+        <p>Autentična domaća kuhinja</p>
+        <a href="#kontakt" class="btn">Rezerviraj stol</a>
+    </div>
+</section>
+
+<section>
+    <h2>O nama</h2>
+    <p>
+    U srcu grada stvaramo jedinstveno gastronomsko iskustvo spajajući tradiciju i moderan pristup kuhinji.
+    Naša strast je kvaliteta, a svaki gost za nas je posebna priča.
+    </p>
+</section>
+
+<section>
+    <h2>Jelovnik</h2>
+    <div class="menu-grid">
+        <div class="card">
+            <h3>Predjela</h3>
+            <p>Bruschette (€6)</p>
+            <p>Juha dana (€5)</p>
+            <p>Salata kuće (€7)</p>
+        </div>
+        <div class="card">
+            <h3>Glavna jela</h3>
+            <p>Teleći odrezak (€18)</p>
+            <p>Piletina s roštilja (€14)</p>
+            <p>Rižoto (€13)</p>
+        </div>
+        <div class="card">
+            <h3>Deserti</h3>
+            <p>Tiramisu (€7)</p>
+            <p>Kolač (€6)</p>
+            <p>Palačinke (€5)</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Galerija</h2>
+    <div class="gallery">
+        <img src="https://via.placeholder.com/400">
+        <img src="https://via.placeholder.com/400">
+        <img src="https://via.placeholder.com/400">
+        <img src="https://via.placeholder.com/400">
+        <img src="https://via.placeholder.com/400">
+        <img src="https://via.placeholder.com/400">
+    </div>
+</section>
+
+<section>
+    <h2>Recenzije</h2>
+    <div class="testimonials">
+        <div class="card">⭐⭐⭐⭐⭐ “Izvrsna atmosfera i hrana.” — Marko</div>
+        <div class="card">⭐⭐⭐⭐⭐ “Najbolji restoran u gradu!” — Ana</div>
+        <div class="card">⭐⭐⭐⭐⭐ “Preporuka svima.” — Ivan</div>
+    </div>
+</section>
+
+<section id="kontakt">
+    <h2>Rezervacija i kontakt</h2>
+    <div class="form">
+        <input type="text" placeholder="Ime">
+        <input type="number" placeholder="Broj osoba">
+        <input type="date">
+        <textarea placeholder="Poruka"></textarea>
+        <button class="btn">Pošalji</button>
+    </div>
+
+    <p><strong>Adresa:</strong> Ulica 123</p>
+    <p><strong>Telefon:</strong> +385...</p>
+    <p><strong>Email:</strong> info@email.com</p>
+</section>
+
+<footer>
+    <p>Restoran Naziv</p>
+    <p>Facebook | Instagram</p>
+</footer>
+
+</body>
+</html>
